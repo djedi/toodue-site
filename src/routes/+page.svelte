@@ -55,7 +55,7 @@
     },
     {
       q: 'Is there an iPhone / Android app?',
-      a: 'TooDue installs as a PWA on both platforms (instructions above) and behaves like a native app: home-screen icon, full-screen, fast. Dedicated native apps are on the roadmap.'
+      a: 'TooDue Tasks is available for iPhone and iPad on the App Store. On Android, install the PWA using the instructions above for a home-screen icon and full-screen experience.'
     },
     {
       q: 'Can I get my data out?',
@@ -176,6 +176,10 @@
     <div class="install-grid">
       <article class="card">
         <h3>🍎 iPhone &amp; iPad</h3>
+        <p>
+          <a href="https://apps.apple.com/us/app/toodue-tasks/id6798487614">Download TooDue Tasks on the App Store</a>.
+        </p>
+        <p class="install-alternative">Prefer the web app? Install it from Safari instead:</p>
         <ol>
           <li>Open <a href={app}>app.toodue.com</a> in <strong>Safari</strong> and sign in.</li>
           <li>Tap the <strong>Share</strong> button (the square with an arrow pointing up).</li>
@@ -537,6 +541,10 @@
     margin: 0;
     color: var(--muted);
     font-size: 0.95rem;
+  }
+
+  .install-alternative {
+    margin-top: 1.2rem !important;
   }
 
   .card-icon {
